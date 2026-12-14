@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light ground */
+  --background: 255 255 255;
+  --surface-alt: 244 246 245;
+  --border: 230 230 230;
+  --ink: 16 18 17;
+  --foreground: 29 35 33;
+  --muted-foreground: 95 106 102;
+  --muted-2: 154 163 159;
+  /* Primary — green */
+  --primary-lighter: 227 244 238;
+  --primary-default: 10 159 124;
+  --primary-dark: 7 131 101;
+  --primary-foreground: 255 255 255;
+  /* Status */
+  --warning-lighter: 251 234 219;
+  --warning-default: 217 122 43;
+  --danger-lighter: 248 225 225;
+  --danger-default: 201 59 59;
+  --info-lighter: 224 233 246;
+  --info-default: 43 76 126;
+  /* Dark ground */
+  --ink-surface: 16 18 17;
+  --ink-surface-2: 26 31 29;
+  --ink-border: 43 51 48;
+  --ink-foreground: 242 245 243;
+  --ink-muted: 167 176 171;
+}
+
+body {
+  background: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-feature-settings: 'tnum' 0;
+}
+.tnum { font-variant-numeric: tabular-nums; }
