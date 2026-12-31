@@ -2,7 +2,10 @@
 import { io, type Socket } from 'socket.io-client';
 import { api } from './api-client';
 
-const ORIGIN = (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3001/api/v1').replace('/api/v1', '');
+const ORIGIN =
+  process.env.NEXT_PUBLIC_SOCKET_URL ??
+  (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3001/api/v1').replace('/api/v1', '');
+
 let socket: Socket | null = null;
 
 export async function getSocket(): Promise<Socket | null> {
